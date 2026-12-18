@@ -1,6 +1,7 @@
 ---
-typora-template: Day 2-5-9 Follow-Up Messages
-description: Short follow-up messages for day 2, day 5, and day 9 after sending a quote
+typora-template:
+  description: Short follow-up messages for day 2, day 5, and day 9 after sending a quote
+  filename: Day 2-5-9 Follow-Up Messages
 ---
 
 # Day 2-5-9 Follow-Up Messages
