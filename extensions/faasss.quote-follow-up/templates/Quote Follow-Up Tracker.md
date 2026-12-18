@@ -1,6 +1,7 @@
 ---
-typora-template: Quote Follow-Up Tracker
-description: Track sent quotes and their day 2, day 5, and day 9 follow-up dates
+typora-template:
+  description: Track sent quotes and their day 2, day 5, and day 9 follow-up dates
+  filename: Quote Follow-Up Tracker
 ---
 
 # Quote Follow-Up Tracker
