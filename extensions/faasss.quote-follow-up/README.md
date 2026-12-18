@@ -23,3 +23,4 @@ Each snippet leaves the client name and quote title as fill-in fields. Replace t
 2. Add a row when you send a quote, and write the day 2, day 5, and day 9 dates in the row.
 3. On each date, insert the matching snippet into your draft, fill in the fields, and send.
 4. Update the status column when the client replies.
+Keep the status column short: Sent, Replied, Accepted, Declined, or Closed.
